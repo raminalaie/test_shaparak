@@ -15,8 +15,8 @@ import time
 # ═══════════════════════════════════════════════════════════
 
 # اطلاعات احراز هویت شاپرک
-SHAPARAK_USERNAME = "your_username_here"  # یوزر خود را اینجا بگذارید
-SHAPARAK_PASSWORD = "rads_pf"  # پسورد خود را اینجا بگذارید
+SHAPARAK_USERNAME = "rads_pf"  # یوزر خود را اینجا بگذارید
+SHAPARAK_PASSWORD = "oqr1Dyphj6gQ"  # پسورد خود را اینجا بگذارید
 
 # اطلاعات تست
 NATIONAL_ID = "2610227078"    # کد ملی 10 رقمی
@@ -31,7 +31,7 @@ PROXY_URL = "socks5://46.245.84.37:500"
 # ═══════════════════════════════════════════════════════════
 
 # URL و endpoint
-BASE_URL = "http://mms.shaparak.ir"
+BASE_URL = "https://mms.shaparak.net"
 ENDPOINT = "/merchant/webService/tax/api/inquiry"
 
 def tax_inquiry(national_id, postal_code):
